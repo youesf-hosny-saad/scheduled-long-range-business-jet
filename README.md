@@ -50,6 +50,50 @@ AeroConcept Studio is an interactive, parametric 3D aircraft conceptual design a
 
 ---
 
+## Application Feature Showcase
+
+### 1. Executive Overview & Mission Compliance Dashboard
+Live KPI summary, validation alerts, interactive 3D preview with dimension callouts, and automated 8-point mission requirement compliance checks.
+
+![Executive Overview & Mission Compliance Dashboard](docs/screenshots/01-overview-dashboard.png)
+
+### 2. Full 3D CAD Workspace & Component Inspector
+Real-time Three.js parametric three-surface model with click-to-inspect component telemetry, KaTeX governing equations, isolation controls, CG/MAC markers, and live geometry sliders.
+
+![Full 3D CAD Workspace & Component Inspector](docs/screenshots/02-3d-cad-inspector.png)
+
+### 3. Fuselage Cabin Cutaway & Integral Wing Fuel Tanks
+Interactive structural cutaway revealing the 4-abreast executive seating cabin and flight deck alongside translucent main wings displaying the integral torsion-box fuel tanks.
+
+![Fuselage Cabin Cutaway & Integral Wing Fuel Tanks](docs/screenshots/03-3d-cutaway-fuel-tanks.png)
+
+### 4. Main Wing Planform & Aerodynamic Chord Design (Module C)
+Parametric planform controls coupled directly to an interactive starboard wing & Mean Aerodynamic Chord (MAC) technical diagram and integral fuel box overlay.
+
+![Main Wing Planform & Aerodynamic Chord Design](docs/screenshots/04-wing-planform-design.png)
+
+### 5. Aerodynamic Drag Polar, Lift Curves & Efficiency (Module D)
+ISA cruise atmosphere evaluation and coupled aerodynamic charts covering the parabolic drag polar, clean/takeoff/landing lift curves, `L/D` vs. true airspeed, and drag force breakdown.
+
+![Aerodynamic Drag Polar, Lift Curves & Efficiency](docs/screenshots/05-aerodynamics-analysis.png)
+
+### 6. Cabin Architecture, Family Layouts & Cross-Section (Module F)
+Switchable cabin configurations (`80 PAX` executive through `150 PAX` charter) with a 3-zone floorplan diagram, fuselage cross-section, and synchronized 3D preview.
+
+![Cabin Architecture, Family Layouts & Cross-Section](docs/screenshots/06-cabin-layout-interior.png)
+
+### 7. Flight Performance, Mission Profile & Field Length (Module H)
+Breguet still-air range, mission altitude/speed and fuel burn profiles, payload-range envelope, and takeoff/landing field distance compliance against the 1,800 m runway limit.
+
+![Flight Performance, Mission Profile & Field Length](docs/screenshots/07-flight-performance-profiles.png)
+
+### 8. Parametric Trade Studies & Operating Economics (Module J)
+Interactive 4 × 4 Wing Loading (`W/S`) × Aspect Ratio (`AR`) sensitivity matrix, sweep charts, Direct Operating Cost (DOC), and Seat-Mile Cost estimation with one-click design application.
+
+![Parametric Trade Studies & Operating Economics](docs/screenshots/08-trade-studies-economics.png)
+
+---
+
 ## Baseline Aircraft Specification (Refined Three-Surface Study)
 
 | Parameter | Baseline Input / Target | Live Model Output (Refined Baseline) |
@@ -89,6 +133,8 @@ AeroConcept Studio is an interactive, parametric 3D aircraft conceptual design a
 ├── package.json
 ├── tsconfig.json
 ├── vite.config.ts
+├── docs/
+│   └── screenshots/                             # Feature showcase PNGs referenced in README.md
 └── src/
     ├── App.tsx                                  # Main shell, header controls, and 13-module sidebar navigation
     ├── index.css                                # Tailwind v4 theme, tabular numerals, and KaTeX styling
