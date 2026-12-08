@@ -1,0 +1,6 @@
+{
+  "name": "AeroConcept Studio — Three-Surface Long-Range Business Jet",
+  "description": "Interactive 3D conceptual aircraft design and preliminary engineering analysis workstation for a scheduled long-range three-surface business jet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
